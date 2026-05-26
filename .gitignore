@@ -1,0 +1,46 @@
+# Data (huge — don't track audio files or CSVs)
+train_audio/
+train_soundscapes/
+test_soundscapes/
+*.ogg
+*.wav
+*.mp3
+*.m4a
+train.csv
+taxonomy.csv
+sample_submission.csv
+train_soundscapes_labels.csv
+recording_location.txt
+
+# Precomputed mels
+precomputed_mels/
+
+# Output
+output/
+*.pt
+*.pth
+thresholds.npy
+submission.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# Kaggle / Temp
+.claude/
+_kaggle_*
+*.zip
+*.jpg
+*.png
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
