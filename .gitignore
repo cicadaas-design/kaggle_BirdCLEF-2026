@@ -44,3 +44,8 @@ _kaggle_*
 # OS
 .DS_Store
 Thumbs.db
+
+# Root-level v1 source (archived in versions/v1/)
+run_train.py
+run_inference.py
+build_notebook.py
